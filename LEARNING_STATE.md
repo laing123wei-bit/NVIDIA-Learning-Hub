@@ -1,7 +1,7 @@
 # NVIDIA Learning State
 
 **Last updated:** November 26, 2026  
-**Target:** NVIDIA Senior Software QA Test Development Engineer, Diagnostics  
+**Target:** Software QA Test Development Engineer, Diagnostics  
 **Current focus:** Python / HackerRank for the written assessment. Use weekend lab work to surface the next skills to practice.
 
 ## Skill checkpoints
